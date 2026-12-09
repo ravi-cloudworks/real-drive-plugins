@@ -1,12 +1,14 @@
 {
   "name": "real-drive-agent",
-  "version": "0.2.1",
-  "description": "Real Drive for Agents: real estate agents and commercial brokers get a Real Drive video (the drive from a listing to the top-rated places its buyer cares about) in their daily plan, meeting prep, owner outreach, market updates and social lead magnet Reels.",
+  "displayName": "Real Drive for Agents",
+  "version": "0.2.2",
+  "description": "Real estate agents and commercial brokers get a Real Drive video (the drive from a listing to the top-rated places its buyer cares about) in their daily plan, meeting prep, owner outreach, market updates and social lead magnet Reels.",
   "author": {
     "name": "Road Animator",
     "url": "https://www.roadanimator.com"
   },
   "homepage": "https://www.roadanimator.com/claude",
+  "repository": "https://github.com/ravi-cloudworks/real-drive-plugins",
   "license": "Proprietary",
   "keywords": [
     "real estate",
@@ -19,7 +21,9 @@
     "listing",
     "lead magnet",
     "Instagram Reels",
-    "Real Drive"
+    "Real Drive",
+    "neighborhood video",
+    "listing presentation"
   ],
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://www.roadanimator.com/claude",
