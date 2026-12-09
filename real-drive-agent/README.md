@@ -25,4 +25,10 @@ It includes the Real Drive connector (`https://www.roadanimator.com/mcp`). Conne
 
 Nothing is made until you check the confirmation card and say yes. Open each Real Drive link on a desktop or laptop computer to build, preview and download the video.
 
+## What it sends
+
+The skills are instructions only: no code runs on your computer. The connector sends Road Animator only what a Real Drive needs: the listing's address and link, the buyer you picked, the places (names, map coordinates, ratings and captions) your role (agent, broker…) and your Google sign-in email. Nothing else from your chat is sent. Road Animator uses it to make your Real Drive link and to count your trial and credits.
+
+Privacy: https://www.roadanimator.com/privacy/ · Terms: https://www.roadanimator.com/terms/
+
 Docs: https://www.roadanimator.com/claude · Support: roadanimator.support@gmail.com
