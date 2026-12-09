@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "real-drive": {
+      "type": "http",
+      "url": "https://www.roadanimator.com/mcp"
+    }
+  }
+}
